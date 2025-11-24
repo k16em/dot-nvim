@@ -4,7 +4,6 @@ local DEFAULT_SETTINGS = {
       "vimls",
       "lua_ls",
       "rust_analyzer",
-      "denols",
       "ts_ls",
       "intelephense",
       "ansiblels",
@@ -44,15 +43,6 @@ vim.lsp.config(
   }
 )
 
-vim.lsp.config(
-  'denols',
-  {
-    capabilities = capabilities,
-    on_attach = on_attach,
-    root_markers = { "deno.json", "deno.jsonc", "deps.ts" },
-    workspace_required = true,
-  }
-)
 vim.lsp.config(
   'ts_ls',
   {
