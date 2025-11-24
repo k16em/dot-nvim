@@ -26,4 +26,5 @@ vim.opt.formatoptions:append('mM')
 vim.opt.number = true
 vim.opt.list = true
 vim.opt.wrap = true
+vim.opt.foldenable = false
 
